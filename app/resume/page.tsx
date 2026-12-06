@@ -257,7 +257,7 @@ export default function ResumePage() {
 
   return (
     <div className="space-y-10">
-      <section className="border-b border-border pb-10">
+      <section className="pb-10">
         <p className="section-title">{content.eyebrow}</p>
         <h1 className="mt-4 text-4xl font-semibold tracking-tight sm:text-5xl">{content.name}</h1>
         <p className="mt-3 text-xl text-foreground/76">{content.title}</p>

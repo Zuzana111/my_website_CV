@@ -48,7 +48,7 @@ export const copy = {
     aboutSnapshot: {
       eyebrow: "About me",
       title: "LLM evaluation and enterprise systems",
-      description: "In 2026 I joined Seznam.cz to work on Seznam AI, the company's AI assistant. I designed and evaluated an LLM-as-a-judge classifier for routing real-estate queries and built the tooling to analyse its behaviour on live traffic.",
+      description: "In 2026 I joined Seznam.cz to work on Seznam Asistent, the company's AI assistant. I led the discovery for bringing real-estate search into the assistant, and designed and evaluated an LLM-as-a-judge classifier for routing real-estate queries.",
       body: "I bring 10+ years of SAP Basis and Security experience in enterprise monitoring, incident response, and release coordination.",
       link: "More about my background"
     },
@@ -117,7 +117,7 @@ export const copy = {
       backgroundBody:
         "I spent 10+ years in enterprise IT — at Accenture, Škoda Auto, CETIN, and others — working on SAP environments where data quality and system reliability were business-critical. That work taught me how to operate inside complex technical environments, where precision matters and things break in ways that affect real people.",
       shiftTitle: "Applied machine learning",
-      shiftBody: "In 2026 I joined Seznam.cz to work on Seznam AI, the company's AI assistant. I designed and evaluated an LLM-as-a-judge classifier for routing real-estate queries and built the tooling to analyse its behaviour on live traffic. It confirmed that I want to build and measure models rather than manage roadmaps, so I'm now looking for an ML engineering role, ideally one where my SAP background counts too.",
+      shiftBody: "In 2026 I joined Seznam.cz to work on Seznam Asistent, the company's AI assistant. I led the discovery for bringing real-estate search into the assistant, and designed and evaluated an LLM-as-a-judge classifier for routing real-estate queries.",
       lookingTitle: "What I'm looking for",
       lookingBody: "Currently open to ML engineering roles in Prague.",
       skillsTitle: "Skills",
@@ -240,7 +240,7 @@ export const copy = {
     aboutSnapshot: {
       eyebrow: "O mně",
       title: "Evaluace LLM a podnikové systémy",
-      description: "V roce 2026 jsem nastoupila do Seznam.cz na Seznam AI, firemního AI asistenta. Navrhla jsem a vyhodnotila klasifikátor typu LLM-as-a-judge pro směrování realitních dotazů a postavila nástroje na analýzu jeho chování na živém provozu.",
+      description: "V roce 2026 jsem nastoupila do Seznam.cz, kde jsem pracovala na firemním AI asistentovi Seznam Asistent. Vedla jsem úvodní analýzu pro začlenění realitního vyhledávání do asistenta a navrhla a vyhodnotila klasifikátor LLM-as-a-judge pro směrování realitních dotazů.",
       body: "Ze SAP Basis a Security si přináším přes 10 let zkušeností s monitoringem, řešením incidentů a koordinací releasů.",
       link: "Více o mém zázemí"
     },
@@ -379,7 +379,7 @@ export const copy = {
       backgroundBody:
         "Strávila jsem více než 10 let v enterprise IT — v Accenture, Škoda Auto, CETIN a dalších firmách — prací v SAP prostředích, kde byla kvalita dat a spolehlivost systémů kritická pro business. Tahle zkušenost mě naučila fungovat ve složitých technických prostředích, kde záleží na přesnosti a kde se chyby reálně dotýkají lidí.",
       shiftTitle: "Aplikované strojové učení",
-      shiftBody: "V roce 2026 jsem nastoupila do Seznam.cz na Seznam AI, firemního AI asistenta. Navrhla jsem a vyhodnotila klasifikátor typu LLM-as-a-judge pro směrování realitních dotazů a postavila nástroje na analýzu jeho chování na živém provozu. Potvrdilo mi to, že chci modely stavět a měřit, ne řídit roadmapy. Proto teď hledám pozici ML engineera, ideálně tam, kde využiju i zkušenosti ze SAP.",
+      shiftBody: "V roce 2026 jsem nastoupila do Seznam.cz, kde jsem pracovala na firemním AI asistentovi Seznam Asistent. Vedla jsem úvodní analýzu pro začlenění realitního vyhledávání do asistenta a navrhla a vyhodnotila klasifikátor LLM-as-a-judge pro směrování realitních dotazů.",
       lookingTitle: "Co hledám",
       lookingBody: "Aktuálně hledám pozici ML engineera v Praze.",
       skillsTitle: "Dovednosti",
