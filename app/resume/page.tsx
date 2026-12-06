@@ -263,7 +263,8 @@ export default function ResumePage() {
         <p className="mt-3 text-xl text-foreground/76">{content.title}</p>
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold">
           <a
-            href="/resume.pdf"
+            href={locale === "cs" ? "/resume-cs.pdf" : "/resume.pdf"}
+            download
             onClick={() =>
               trackEvent("resume_download", {
                 source_page: "/resume",
