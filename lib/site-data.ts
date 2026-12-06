@@ -1,6 +1,6 @@
 export const siteMeta = {
   name: "Zuzana",
-  title: "Data Analytics & Applied AI",
+  title: "Applied ML & LLM Evaluation",
   email: "trnkovaz@gmail.com",
   phone: "+420 774 888 074",
   location: "Prague, Czech Republic",
@@ -69,20 +69,20 @@ export const featuredProjects = [
 
 export const skillGroups = [
   {
-    title: "Analytics",
-    items: ["SQL", "Python", "Pandas", "Data Visualization"]
+    title: "AI & LLM",
+    items: ["LangChain", "OpenAI API", "RAG pipelines", "FAISS", "LLM evaluation (LLM-as-a-judge, Cohen's κ)", "Langfuse"]
   },
   {
     title: "Modeling",
     items: ["scikit-learn", "Feature Engineering", "Model Evaluation", "Keras"]
   },
   {
-    title: "Tools",
-    items: ["Jupyter", "Git", "Streamlit", "GitHub"]
+    title: "Analytics",
+    items: ["SQL", "Python", "Pandas", "Data Visualization"]
   },
   {
-    title: "AI & LLM",
-    items: ["LangChain", "OpenAI API", "RAG pipelines", "FAISS"]
+    title: "Tools",
+    items: ["Jupyter", "Git", "Streamlit", "GitHub", "SQLite"]
   }
 ] as const;
 
@@ -104,16 +104,6 @@ export const writingItems = [
     href: "https://medium.com/@zuzanalabs/building-a-real-time-futures-trading-bot-in-python-with-interactive-brokers-eed142357658?source=friends_link&sk=8740135ef14977331683638d7c080643",
     readTime: "6 min read",
     accent: "green"
-  },
-  {
-    category: "Applied AI",
-    title: "How I Built a RAG Portfolio Assistant with LangChain and FAISS",
-    description:
-      "From zero to a deployed AI chatbot — building a retrieval-augmented generation pipeline over custom documents using LangChain, FAISS, and OpenAI GPT-4o-mini.",
-    href: "#",
-    readTime: "~12 min read",
-    status: "Coming soon",
-    accent: "sand"
   }
 ] as const;
 

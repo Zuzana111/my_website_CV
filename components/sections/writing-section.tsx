@@ -29,8 +29,8 @@ export function WritingSection() {
               <h2 className="mt-3 text-lg font-semibold leading-7 tracking-tight">{item.title}</h2>
               <p className="mt-4 text-sm leading-7 text-foreground/72">{item.description}</p>
               <div className="mt-5 flex items-center justify-between gap-4 text-sm text-foreground/58">
-                <span>{isDisabled ? item.status : "Read on Medium →"}</span>
-                <span>{item.readTime}</span>
+                <span>{isDisabled && "status" in item && typeof item.status === "string" ? item.status : "Read on Medium →"}</span>
+                {item.readTime && <span>{item.readTime}</span>}
               </div>
             </>
           );
