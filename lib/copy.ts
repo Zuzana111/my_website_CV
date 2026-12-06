@@ -9,8 +9,8 @@ export const defaultLocale: Locale = "en";
 export const copy = {
   en: {
     meta: {
-      title: "Portfolio | Data Analytics & Applied AI",
-      description: "Personal portfolio website for a transition into data analytics and applied AI."
+      title: "Zuzana Shivram Sami — Applied ML & LLM Evaluation",
+      description: "ML engineering portfolio: LLM-as-a-judge evaluation for a live AI assistant, scikit-learn models, Python data pipelines. 10+ years of SAP enterprise systems."
     },
     nav: [
       { href: "/", label: "Home" },
@@ -26,50 +26,42 @@ export const copy = {
       czech: "CZ"
     },
     sidebar: {
-      title: siteMeta.title,
-      intro: "Portfolio for a career transition into analytics and applied AI.",
+      title: "Applied ML & LLM Evaluation",
+      intro: "Portfolio of applied machine learning and LLM evaluation.",
       socialLinks
     },
     footer: {
-      title: siteMeta.title,
+      title: "Applied ML & LLM Evaluation",
       location: siteMeta.location
     },
     hero: {
-      eyebrow: siteMeta.title,
+      eyebrow: "Zuzana Shivram Sami",
       greeting: "Hello, my name is Zuzana.",
       welcome: "Welcome!",
-      title: "Transitioning into data analytics and applied AI with a practical builder's mindset.",
-      description:
-        "I build data products and AI tools — from ML classification models and trading bots to RAG pipelines with LangChain and OpenAI.",
+      title: "Applied ML & LLM Evaluation",
+      description: "I build and evaluate ML systems in Python: LLM-as-a-judge evaluation for a live AI assistant, scikit-learn models, and event-driven trading engines. Backed by 10+ years of SAP enterprise systems.",
       primaryCta: "View Projects",
       secondaryCta: "Resume",
-      focusTitle: "Current focus:",
-      focusItems: [
-        "Building projects in analytics and applied AI — ML models, trading systems, and RAG pipelines.",
-        "Packaging them into usable tools — deployed on Streamlit with live demos anyone can try.",
-        "Documenting the process through GitHub and technical writing on Medium."
-      ]
+      focusTitle: "Experience",
+      focusItems: ["Seznam.cz — Seznam AI, LLM evaluation (2026)","Data Science Bootcamp, Coding Bootcamp Praha","SAP Basis & Security at Accenture, Škoda Auto, CETIN"]
     },
     aboutSnapshot: {
       eyebrow: "About me",
-      title: "A transition grounded in analytical thinking and practical execution.",
-      description:
-        "Former SAP consultant with 10+ years in enterprise IT, now focused on data analytics and applied AI. I build practical projects in Python, SQL, machine learning, and Streamlit with an emphasis on clarity, usability, and business relevance.",
-      body:
-        "I'm moving into data analytics and applied AI through hands-on projects that combine research, data interpretation, and technical problem solving. My interest is in building systems that are not only technically sound, but also clear, useful, and easy to trust.",
+      title: "LLM evaluation and enterprise systems",
+      description: "In 2026 I joined Seznam.cz to work on Seznam AI, the company's AI assistant. I designed and evaluated an LLM-as-a-judge classifier for routing real-estate queries and built the tooling to analyse its behaviour on live traffic.",
+      body: "I bring 10+ years of SAP Basis and Security experience in enterprise monitoring, incident response, and release coordination.",
       link: "More about my background"
     },
     featuredProjects: {
       eyebrow: "Projects",
       title: "Selected Projects",
-      description:
-        "From ML classifiers and algorithmic trading bots to RAG-powered AI tools — all deployed, all with code.",
+      description: "Selected work in LLM evaluation, machine learning, and trading automation.",
       link: "See all projects",
       projects: featuredProjects
     },
     skills: {
       eyebrow: "Skills",
-      title: "A focused toolkit for analytics, experimentation, and applied AI work.",
+      title: "Machine learning, evaluation, and tooling",
       description:
         "The emphasis is on clear analysis, structured experimentation, and turning technical outputs into something decision-ready.",
       groups: skillGroups
@@ -100,27 +92,34 @@ export const copy = {
       title: "Notes, articles, and reflections in progress.",
       description:
         "A space for future Medium writing on analytics, applied AI, technical problem solving, and lessons from a career transition.",
-      items: writingItems
+      items: [
+        {
+          category: "LLM Evaluation",
+          title: "Why Temperature 0 Is Not Deterministic",
+          description: "Why an LLM can return different answers to the same prompt even at temperature 0, and what that means for evaluating LLM outputs.",
+          href: "https://medium.com/@zuzanalabs/why-temperature-0-is-not-deterministic-c114524f09fe",
+          readTime: "",
+          accent: "sand"
+        },
+        ...writingItems
+      ]
     },
     contactCta: {
       eyebrow: "Contact",
-      title: "Open to analytics and applied AI opportunities.",
-      description:
-        "If you’re hiring for a data analyst or applied AI role, or want to discuss a project, I’d be glad to connect.",
+      title: "Open to ML engineering roles in Prague.",
+      description: "Get in touch about ML engineering roles or projects.",
       button: "Get In Touch"
     },
     aboutPage: {
       eyebrow: "About",
-      title: "Enterprise background. Analytics and AI focus, now.",
+      title: "From SAP systems to applied ML",
       backgroundTitle: "Background",
       backgroundBody:
         "I spent 10+ years in enterprise IT — at Accenture, Škoda Auto, CETIN, and others — working on SAP environments where data quality and system reliability were business-critical. That work taught me how to operate inside complex technical environments, where precision matters and things break in ways that affect real people.",
-      shiftTitle: "The shift",
-      shiftBody:
-        "My interest in financial markets is what pulled me fully into data and AI. I wanted to build systems that analyse and predict — not just maintain. After completing Data Science Bootcamp at Coding Bootcamp Praha, I built real projects: an ML classification model to target banking clients, deployed as a live Streamlit dashboard, and two event-driven trading bots in Python connected to the Interactive Brokers API. I write about my work on Medium, because explaining what you've built is as important as building it.",
+      shiftTitle: "Applied machine learning",
+      shiftBody: "In 2026 I joined Seznam.cz to work on Seznam AI, the company's AI assistant. I designed and evaluated an LLM-as-a-judge classifier for routing real-estate queries and built the tooling to analyse its behaviour on live traffic. It confirmed that I want to build and measure models rather than manage roadmaps, so I'm now looking for an ML engineering role, ideally one where my SAP background counts too.",
       lookingTitle: "What I'm looking for",
-      lookingBody:
-        "I'm open to roles across data analytics, data science, and applied AI — wherever analytical thinking and an understanding of how real organisations use data can make a difference. My background bridges the technical and the operational, and I'm looking for work where that combination is genuinely useful.",
+      lookingBody: "Currently open to ML engineering roles in Prague.",
       skillsTitle: "Skills",
       skillGroups: [
         {
@@ -170,7 +169,8 @@ export const copy = {
       eyebrow: "Contact",
       title: "Let's connect.",
       description:
-        "For opportunities, collaboration, or project conversations, send a message below or contact me directly by email.",
+        "Currently open to ML engineering roles in Prague. For opportunities, collaboration, or project conversations, send a message below or contact me directly by email.",
+      availability: "Currently open to ML engineering roles in Prague.",
       formTitle: "I have got just what you need. Let's talk.",
       emailLabel: "Email",
       phoneLabel: "Phone",
@@ -196,8 +196,8 @@ export const copy = {
   },
   cs: {
     meta: {
-      title: "Portfolio | Datová analytika a aplikovaná AI",
-      description: "Osobní portfolio pro kariérní přechod do datové analytiky a aplikované AI."
+      title: "Zuzana Shivram Sami — Aplikované ML a evaluace LLM",
+      description: "Portfolio pro ML engineering: evaluace LLM-as-a-judge pro AI asistenta v provozu, modely ve scikit-learn, datové pipeliny v Pythonu. Přes 10 let v enterprise SAP."
     },
     nav: [
       { href: "/", label: "Domů" },
@@ -213,8 +213,8 @@ export const copy = {
       czech: "CZ"
     },
     sidebar: {
-      title: "Datová analytika a aplikovaná AI",
-      intro: "Portfolio pro kariérní přechod do analytiky a aplikované AI.",
+      title: "Aplikované ML a evaluace LLM",
+      intro: "Portfolio aplikovaného strojového učení a evaluace LLM.",
       socialLinks: [
         { label: "GitHub", href: siteMeta.github },
         { label: "LinkedIn", href: siteMeta.linkedin },
@@ -223,39 +223,31 @@ export const copy = {
       ]
     },
     footer: {
-      title: "Datová analytika a aplikovaná AI",
+      title: "Aplikované ML a evaluace LLM",
       location: "Praha, Česká republika"
     },
     hero: {
-      eyebrow: "Datová analytika a aplikovaná AI",
+      eyebrow: "Zuzana Shivram Sami",
       greeting: "Ahoj, jmenuji se Zuzana.",
       welcome: "Vítejte!",
-      title: "Směřuji do datové analytiky a aplikované AI s praktickým přístupem k tvorbě řešení.",
-      description:
-        "Stavím datové produkty a AI nástroje — od ML klasifikačních modelů a trading botů po RAG pipelines s LangChain a OpenAI.",
+      title: "Aplikované ML a evaluace LLM",
+      description: "Stavím a vyhodnocuji ML systémy v Pythonu: evaluace LLM-as-a-judge pro AI asistenta v provozu, modely ve scikit-learn a event-driven obchodní systémy. Za sebou mám přes 10 let v enterprise SAP.",
       primaryCta: "Zobrazit projekty",
       secondaryCta: "Životopis",
-      focusTitle: "Aktuální zaměření",
-      focusItems: [
-        "Stavím projekty v analytice a aplikované AI — ML modely, trading systémy a RAG pipelines.",
-        "Balím je do použitelných nástrojů — nasazených na Streamlitu s živými demy, která si může kdokoliv vyzkoušet.",
-        "Dokumentuji celý proces přes GitHub a technické psaní na Medium."
-      ]
+      focusTitle: "Zkušenosti",
+      focusItems: ["Seznam.cz — Seznam AI, evaluace LLM (2026)","Data Science Bootcamp, Coding Bootcamp Praha","SAP Basis & Security v Accenture, Škoda Auto, CETIN"]
     },
     aboutSnapshot: {
       eyebrow: "O mně",
-      title: "Kariérní změna postavená na analytickém myšlení a praktickém provedení.",
-      description:
-        "Bývalá SAP konzultantka s více než 10 lety zkušeností v enterprise IT, nyní zaměřená na datovou analytiku a aplikovanou AI. Stavím praktické projekty v Pythonu, SQL, machine learningu a Streamlitu s důrazem na srozumitelnost, použitelnost a business relevanci.",
-      body:
-        "Do datové analytiky a aplikované AI přecházím skrze praktické projekty, které spojují výzkum, interpretaci dat a technické řešení problémů. Zajímá mě tvorba systémů, které jsou nejen technicky kvalitní, ale také srozumitelné, užitečné a důvěryhodné.",
+      title: "Evaluace LLM a podnikové systémy",
+      description: "V roce 2026 jsem nastoupila do Seznam.cz na Seznam AI, firemního AI asistenta. Navrhla jsem a vyhodnotila klasifikátor typu LLM-as-a-judge pro směrování realitních dotazů a postavila nástroje na analýzu jeho chování na živém provozu.",
+      body: "Ze SAP Basis a Security si přináším přes 10 let zkušeností s monitoringem, řešením incidentů a koordinací releasů.",
       link: "Více o mém zázemí"
     },
     featuredProjects: {
       eyebrow: "Projekty",
       title: "Vybrané projekty",
-      description:
-        "Od ML klasifikátorů a algoritmických trading botů po AI nástroje postavené na RAG — vše nasazené, vše s kódem.",
+      description: "Vybrané projekty z evaluace LLM, strojového učení a automatizace obchodování.",
       link: "Všechny projekty",
       projects: [
         {
@@ -309,22 +301,14 @@ export const copy = {
     },
     skills: {
       eyebrow: "Dovednosti",
-      title: "Zaměřený toolkit pro analytiku, experimenty a aplikovanou AI.",
+      title: "Strojové učení, evaluace a nástroje",
       description:
         "Důraz je na jasnou analýzu, strukturované experimentování a převod technických výstupů do podoby použitelné pro rozhodování.",
       groups: [
-        {
-          title: "Analytika",
-          items: ["SQL", "Python", "Pandas", "Datová vizualizace"]
-        },
-        {
-          title: "Modelování",
-          items: ["scikit-learn", "Návrh experimentů", "Feature engineering", "Vyhodnocení"]
-        },
-        {
-          title: "Nástroje",
-          items: ["Jupyter", "Git", "Streamlit", "Dashboardy"]
-        }
+        { title: "AI a LLM", items: ["LLM evaluation (LLM-as-a-judge, Cohen's κ)", "Langfuse"] },
+        { title: "Modelování", items: ["scikit-learn", "Návrh experimentů", "Feature engineering", "Vyhodnocení"] },
+        { title: "Analytika", items: ["SQL", "Python", "Pandas", "Datová vizualizace"] },
+        { title: "Nástroje", items: ["Jupyter", "Git", "Streamlit", "Dashboardy", "SQLite"] }
       ]
     },
     chatbot: {
@@ -355,6 +339,14 @@ export const copy = {
         "Prostor pro budoucí Medium články o analytice, aplikované AI, technickém řešení problémů a zkušenostech z kariérní změny.",
       items: [
         {
+          category: "LLM Evaluation",
+          title: "Why Temperature 0 Is Not Deterministic",
+          description: "Proč LLM může na stejný prompt vrátit různé odpovědi i při temperature 0 a co to znamená pro vyhodnocování výstupů LLM.",
+          href: "https://medium.com/@zuzanalabs/why-temperature-0-is-not-deterministic-c114524f09fe",
+          readTime: "",
+          accent: "sand"
+        },
+        {
           category: "Machine Learning",
           title: "Building a Machine Learning Model to Predict Which Clients Were Most Likely to Invest",
           description:
@@ -371,38 +363,25 @@ export const copy = {
           href: "https://medium.com/@zuzanalabs/building-a-real-time-futures-trading-bot-in-python-with-interactive-brokers-eed142357658?source=friends_link&sk=8740135ef14977331683638d7c080643",
           readTime: "6 min read",
           accent: "green"
-        },
-        {
-          category: "Applied AI",
-          title: "How I Built a RAG Portfolio Assistant with LangChain and FAISS",
-          description:
-            "From zero to a deployed AI chatbot — building a retrieval-augmented generation pipeline over custom documents using LangChain, FAISS, and OpenAI GPT-4o-mini.",
-          href: "#",
-          readTime: "~12 min read",
-          status: "Coming soon",
-          accent: "sand"
         }
       ]
     },
     contactCta: {
       eyebrow: "Kontakt",
-      title: "Otevřená příležitostem v analytice a aplikované AI.",
-      description:
-        "Pokud hledáte někoho na roli datového analytika nebo v aplikované AI, případně chcete probrat projekt, ráda se spojím.",
+      title: "Hledám pozici ML engineera v Praze.",
+      description: "Ráda se spojím kvůli ML engineering rolím nebo projektům.",
       button: "Ozvat se"
     },
     aboutPage: {
       eyebrow: "O mně",
-      title: "Enterprise zázemí. Teď fokus na analytiku a AI.",
+      title: "Od SAP systémů k aplikovanému ML",
       backgroundTitle: "Zázemí",
       backgroundBody:
         "Strávila jsem více než 10 let v enterprise IT — v Accenture, Škoda Auto, CETIN a dalších firmách — prací v SAP prostředích, kde byla kvalita dat a spolehlivost systémů kritická pro business. Tahle zkušenost mě naučila fungovat ve složitých technických prostředích, kde záleží na přesnosti a kde se chyby reálně dotýkají lidí.",
-      shiftTitle: "Posun",
-      shiftBody:
-        "Právě zájem o finanční trhy mě přivedl naplno k datům a AI. Chtěla jsem stavět systémy, které analyzují a predikují — ne jen udržovat provoz. Po absolvování Data Science Bootcampu v Coding Bootcamp Praha jsem postavila konkrétní projekty: ML klasifikační model pro cílení bankovních klientů, nasazený jako živý Streamlit dashboard, a dva event-driven trading boty v Pythonu napojené na Interactive Brokers API. O své práci píšu i na Medium, protože umět vysvětlit, co člověk postavil, je stejně důležité jako to skutečně postavit.",
+      shiftTitle: "Aplikované strojové učení",
+      shiftBody: "V roce 2026 jsem nastoupila do Seznam.cz na Seznam AI, firemního AI asistenta. Navrhla jsem a vyhodnotila klasifikátor typu LLM-as-a-judge pro směrování realitních dotazů a postavila nástroje na analýzu jeho chování na živém provozu. Potvrdilo mi to, že chci modely stavět a měřit, ne řídit roadmapy. Proto teď hledám pozici ML engineera, ideálně tam, kde využiju i zkušenosti ze SAP.",
       lookingTitle: "Co hledám",
-      lookingBody:
-        "Jsem otevřená rolím v datové analytice, data science i aplikované AI — všude tam, kde může analytické myšlení a porozumění tomu, jak organizace opravdu pracují s daty, přinést hodnotu. Moje zázemí propojuje technickou i provozní stránku a hledám práci, kde je tahle kombinace skutečně užitečná.",
+      lookingBody: "Aktuálně hledám pozici ML engineera v Praze.",
       skillsTitle: "Dovednosti",
       skillGroups: [
         {
@@ -456,7 +435,8 @@ export const copy = {
       eyebrow: "Kontakt",
       title: "Spojme se.",
       description:
-        "Pro příležitosti, spolupráci nebo debatu o projektu pošlete zprávu níže nebo mě kontaktujte přímo e-mailem.",
+        "Aktuálně hledám pozici ML engineera v Praze. Pro příležitosti, spolupráci nebo debatu o projektu pošlete zprávu níže nebo mě kontaktujte přímo e-mailem.",
+      availability: "Aktuálně hledám pozici ML engineera v Praze.",
       formTitle: "Mám přesně to, co potřebujete. Pojďme si promluvit.",
       emailLabel: "E-mail",
       phoneLabel: "Telefon",

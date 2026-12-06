@@ -9,7 +9,7 @@ const resumeContent = {
   en: {
     eyebrow: "Resume",
     name: "Zuzana Shivram Sami",
-    title: "Data Analytics & Applied AI — Former SAP Basis & Security Specialist",
+    title: "Applied ML & LLM Evaluation | SAP Basis & Security",
     downloadCv: "Download CV",
     sections: {
       professionalSummary: "Professional Summary",
@@ -20,15 +20,15 @@ const resumeContent = {
       certifications: "Certifications & Training",
       interests: "Interests"
     },
-    summary:
-      "Former SAP Basis and Security specialist with 10+ years of experience across enterprise environments, including Accenture, Škoda Auto, CETIN, and freelance work. Currently transitioning into data analytics and applied AI after completing an intensive data science bootcamp. Building practical projects in SQL, Python, machine learning, and decision-support tools, with a growing focus on trading analytics and real-world AI applications.",
+    summary: "Hands-on LLM evaluation at Seznam.cz, Python ML projects, and 10+ years of SAP Basis & Security at Accenture, Škoda Auto and CETIN.",
     skills: [
-      { label: "Languages", value: "Python, SQL, ABAP" },
+      { label: "AI & LLM", value: "LLM evaluation (LLM-as-a-judge, Cohen's κ), Langfuse" },
       {
-        label: "Data & ML",
+        label: "Modeling",
         value:
           "pandas, NumPy, Matplotlib, Plotly, Keras, ETL, regression, decision trees, random forest, AdaBoost, NLP"
       },
+      { label: "Languages", value: "Python, SQL, ABAP" },
       {
         label: "Analytics",
         value: "dashboards, exploratory analysis, feature engineering, model evaluation"
@@ -37,9 +37,20 @@ const resumeContent = {
         label: "Enterprise / IT",
         value: "SAP Basis, SAP Security, transport management, monitoring, user management, release management"
       },
-      { label: "Tools", value: "GitHub, Jupyter, Dash" }
+      { label: "Tools", value: "GitHub, Jupyter, Dash, SQLite" }
     ],
     experience: [
+      {
+        title: "Seznam.cz, Prague · AI Product Manager / Ranking Engineer",
+        period: "Jul 2026 – Nov 2026",
+        bullets: [
+          "Designed and built an LLM-as-a-judge cascade classifier for routing real-estate queries in Seznam AI. On the development set, it beat a single monolithic prompt by more than the measured run-to-run noise.",
+          "Built and validated a hand-labelled evaluation dataset with deterministic dev/test splits and integrity checks. Evaluated with Cohen's κ, repeated runs and prevalence correction.",
+          "Monitored the judge's outputs on live assistant traffic in Langfuse, flagged a systematic misclassification and traced its root cause.",
+          "Built a Python pipeline for trace analysis and annotation: Langfuse exports → classification → SQLite → Streamlit UI.",
+          "Tuned tool definitions for an agentic assistant using replay-based evaluation."
+        ]
+      },
       {
         title: "Freelance SAP Consultant - Gavrit Solutions (Remote, project-based)",
         period: "May 2021 - Nov 2025",
@@ -112,7 +123,7 @@ const resumeContent = {
   cs: {
     eyebrow: "Životopis",
     name: "Zuzana Shivram Sami",
-    title: "Datová analytika a aplikovaná AI — Bývalá specialistka na SAP Basis a Security",
+    title: "Aplikované ML a evaluace LLM | SAP Basis & Security",
     downloadCv: "Stáhnout CV",
     sections: {
       professionalSummary: "Profesní shrnutí",
@@ -123,15 +134,15 @@ const resumeContent = {
       certifications: "Certifikace a školení",
       interests: "Zájmy"
     },
-    summary:
-      "Bývalá specialistka na SAP Basis a Security s více než 10 lety zkušeností v enterprise prostředí, včetně Accenture, Škoda Auto, CETIN a freelance spoluprací. Aktuálně přecházím do datové analytiky a aplikované AI po absolvování intenzivního data science bootcampu. Stavím praktické projekty v SQL, Pythonu, machine learningu a decision-support nástrojích, se stále větším zaměřením na trading analytiku a reálné AI aplikace.",
+    summary: "Praktická evaluace LLM v Seznam.cz, ML projekty v Pythonu a přes 10 let SAP Basis & Security v Accenture, Škoda Auto a CETIN.",
     skills: [
-      { label: "Jazyky", value: "Python, SQL, ABAP" },
+      { label: "AI a LLM", value: "LLM evaluation (LLM-as-a-judge, Cohen's κ), Langfuse" },
       {
-        label: "Data a ML",
+        label: "Modelování",
         value:
           "pandas, NumPy, Matplotlib, Plotly, Keras, ETL, regrese, decision trees, random forest, AdaBoost, NLP"
       },
+      { label: "Jazyky", value: "Python, SQL, ABAP" },
       {
         label: "Analytika",
         value: "dashboardy, exploratorní analýza, feature engineering, vyhodnocení modelů"
@@ -140,9 +151,20 @@ const resumeContent = {
         label: "Enterprise / IT",
         value: "SAP Basis, SAP Security, transport management, monitoring, user management, release management"
       },
-      { label: "Nástroje", value: "GitHub, Jupyter, Dash" }
+      { label: "Nástroje", value: "GitHub, Jupyter, Dash, SQLite" }
     ],
     experience: [
+      {
+        title: "Seznam.cz, Praha · AI Product Manager / Ranking Engineer",
+        period: "Čvc 2026 – Lis 2026",
+        bullets: [
+          "Navrhla a postavila kaskádový klasifikátor LLM-as-a-judge pro směrování realitních dotazů v Seznam AI. Na vývojové sadě překonal jeden monolitický prompt o víc, než byl změřený šum mezi běhy.",
+          "Postavila a ověřila ručně anotovaný evaluační dataset s deterministickými dev/test splity a kontrolami integrity. Vyhodnocení pomocí Cohenova κ, opakovaných běhů a korekce prevalence.",
+          "Sledovala výstupy judge na živém provozu asistenta v Langfuse, odhalila systematickou chybnou klasifikaci a dohledala její příčinu.",
+          "Postavila pipeline v Pythonu pro analýzu a anotaci traců: exporty z Langfuse → klasifikace → SQLite → Streamlit UI.",
+          "Ladila definice nástrojů pro agentního asistenta pomocí replay evaluace."
+        ]
+      },
       {
         title: "Freelance SAP Consultant - Gavrit Solutions (Remote, project-based)",
         period: "Kvě 2021 - Lis 2025",
