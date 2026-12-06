@@ -67,7 +67,6 @@ export default function ContactPage() {
         title={content.contactPage.title}
         description={content.contactPage.description}
       />
-      <p className="text-base leading-7 text-foreground/72">{content.contactPage.availability}</p>
       <section className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
         <div className="space-y-7 pt-1">
           <a

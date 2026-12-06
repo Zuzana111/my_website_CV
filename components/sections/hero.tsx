@@ -94,9 +94,8 @@ export function Hero() {
           </div>
         </div>
         <p className="section-title">{content.hero.eyebrow}</p>
-        <p aria-hidden="true" className="type-cursor mt-3 min-h-6 text-sm text-foreground/72">{typedGreeting}</p>
-        <h1 className="mt-4 w-full max-w-3xl text-center text-3xl font-semibold tracking-tight text-accent-deep sm:text-4xl">
-          {content.hero.title}
+        <h1 className="type-cursor mt-5 w-full max-w-3xl text-center text-3xl font-semibold tracking-tight text-accent-deep sm:text-4xl">
+          {typedGreeting}
         </h1>
         <p className="mt-6 w-full max-w-3xl text-center text-lg leading-8 text-foreground/72">{content.hero.description}</p>
         <div className="mt-8 flex flex-wrap justify-center gap-5">
@@ -105,9 +104,14 @@ export function Hero() {
             {content.hero.secondaryCta}
           </ButtonLink>
         </div>
-        <p className="mt-10 max-w-2xl border-t border-border pt-6 text-sm leading-7 text-foreground/72">
-          {content.hero.experience}
-        </p>
+        <div className="mt-12 flex w-full max-w-2xl flex-col items-center border-t border-border pt-6 text-center">
+          <p className="section-title text-center">{content.hero.focusTitle}</p>
+          <ul className="mt-5 max-w-xl space-y-4 text-sm leading-7 text-foreground/72">
+            {content.hero.focusItems.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

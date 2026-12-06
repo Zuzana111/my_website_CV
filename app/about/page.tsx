@@ -33,6 +33,10 @@ export default function AboutPage() {
           <p className="mt-4 text-base leading-8 text-foreground/74">{content.aboutPage.shiftBody}</p>
         </article>
 
+        <article className="border-t border-border pt-8">
+          <h2 className="text-2xl font-semibold tracking-tight">{content.aboutPage.lookingTitle}</h2>
+          <p className="mt-4 text-base leading-8 text-foreground/74">{content.aboutPage.lookingBody}</p>
+        </article>
       </section>
 
       <section className="border-t border-border pt-8">
