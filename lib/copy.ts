@@ -35,11 +35,11 @@ export const copy = {
       location: siteMeta.location
     },
     hero: {
-      eyebrow: "Zuzana Shivram Sami",
+      eyebrow: "",
       greeting: "Hello, my name is Zuzana.",
       welcome: "Welcome!",
       title: "Applied ML & LLM Evaluation",
-      description: "I build and evaluate ML systems in Python: LLM-as-a-judge evaluation for a live AI assistant, scikit-learn models, and event-driven trading engines. Backed by 10+ years of SAP enterprise systems.",
+      description: "I build evaluation for LLM products, from hand-labelled goldsets to LLM-as-a-judge classifiers running on live traffic. Most recently at Seznam, on real-estate search in its AI assistant. Before that, 10+ years in enterprise SAP systems.",
       primaryCta: "View Projects",
       secondaryCta: "Resume",
       focusTitle: "Experience",
@@ -227,11 +227,11 @@ export const copy = {
       location: "Praha, Česká republika"
     },
     hero: {
-      eyebrow: "Zuzana Shivram Sami",
+      eyebrow: "",
       greeting: "Ahoj, jmenuji se Zuzana.",
       welcome: "Vítejte!",
       title: "Aplikované ML a evaluace LLM",
-      description: "Stavím a vyhodnocuji ML systémy v Pythonu: evaluace LLM-as-a-judge pro AI asistenta v provozu, modely ve scikit-learn a event-driven obchodní systémy. Za sebou mám přes 10 let v enterprise SAP.",
+      description: "Vytvářím evaluace pro LLM produkty, od ručně anotovaných goldsetů po klasifikátory LLM-as-a-judge na živém provozu. Naposledy v Seznamu, kde jsem pracovala na realitním vyhledávání v jeho AI asistentovi. Předtím přes 10 let v podnikových SAP systémech.",
       primaryCta: "Zobrazit projekty",
       secondaryCta: "Životopis",
       focusTitle: "Zkušenosti",

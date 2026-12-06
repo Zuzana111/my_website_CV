@@ -43,12 +43,12 @@ const resumeContent = {
       {
         title: "Seznam.cz, Prague · AI Product Manager / Ranking Engineer",
         period: "Jul 2026 – Nov 2026",
+        description: "Evaluation and integration of real-estate search (Sreality) into Seznam Asistent, Seznam's LLM assistant.",
         bullets: [
-          "Designed and built an LLM-as-a-judge cascade classifier for routing real-estate queries in Seznam AI. On the development set, it beat a single monolithic prompt by more than the measured run-to-run noise.",
-          "Built and validated a hand-labelled evaluation dataset with deterministic dev/test splits and integrity checks. Evaluated with Cohen's κ, repeated runs and prevalence correction.",
-          "Monitored the judge's outputs on live assistant traffic in Langfuse, flagged a systematic misclassification and traced its root cause.",
-          "Built a Python pipeline for trace analysis and annotation: Langfuse exports → classification → SQLite → Streamlit UI.",
-          "Tuned tool definitions for an agentic assistant using replay-based evaluation."
+          "Led the discovery for bringing Sreality (real-estate portal) into Seznam Asistent. Analysed live assistant traces to see how users ask about real estate, and replaced the planned scenario taxonomy with one based on actual user behaviour.",
+          "Designed and built an LLM-as-a-judge cascade that classifies real-estate queries, evaluated against a hand-labelled goldset with Cohen's κ.",
+          "Built internal Python tooling for trace analysis and annotation (Langfuse, Streamlit).",
+          "Defined Sreality's Q4 roadmap within FindHub Relevance: automated search-quality monitoring, locality detection and reranking."
         ]
       },
       {
@@ -157,12 +157,12 @@ const resumeContent = {
       {
         title: "Seznam.cz, Praha · AI Product Manager / Ranking Engineer",
         period: "Čvc 2026 – Lis 2026",
+        description: "Evaluace a integrace realitního vyhledávání (Sreality) do Seznam Asistenta, LLM asistenta společnosti Seznam.",
         bullets: [
-          "Navrhla a postavila kaskádový klasifikátor LLM-as-a-judge pro směrování realitních dotazů v Seznam AI. Na vývojové sadě překonal jeden monolitický prompt o víc, než byl změřený šum mezi běhy.",
-          "Postavila a ověřila ručně anotovaný evaluační dataset s deterministickými dev/test splity a kontrolami integrity. Vyhodnocení pomocí Cohenova κ, opakovaných běhů a korekce prevalence.",
-          "Sledovala výstupy judge na živém provozu asistenta v Langfuse, odhalila systematickou chybnou klasifikaci a dohledala její příčinu.",
-          "Postavila pipeline v Pythonu pro analýzu a anotaci traců: exporty z Langfuse → klasifikace → SQLite → Streamlit UI.",
-          "Ladila definice nástrojů pro agentního asistenta pomocí replay evaluace."
+          "Vedla úvodní analýzu pro integraci realitního portálu Sreality do Seznam Asistenta. Analyzovala produkční trace asistenta, aby zjistila, jak se uživatelé ptají na nemovitosti, a nahradila plánovanou taxonomii scénářů taxonomií založenou na skutečném chování uživatelů.",
+          "Navrhla a postavila kaskádu LLM-as-a-judge pro klasifikaci realitních dotazů, vyhodnocenou proti ručně anotovanému goldsetu pomocí Cohenova κ.",
+          "Vytvořila interní nástroje v Pythonu pro analýzu a anotaci traců (Langfuse, Streamlit).",
+          "Definovala Q4 roadmapu Sreality v rámci FindHub Relevance: automatizovaný monitoring kvality vyhledávání, detekci lokalit a reranking."
         ]
       },
       {
@@ -327,6 +327,7 @@ export default function ResumePage() {
                 <h3 className="text-xl font-semibold tracking-tight">{item.title}</h3>
                 <p className="text-sm font-medium uppercase tracking-[0.18em] text-accent-deep">{item.period}</p>
               </div>
+              {"description" in item && <p><em>{item.description}</em></p>}
               <ul className="space-y-2">
                 {item.bullets.map((bullet) => (
                   <li key={bullet} className="leading-7">
