@@ -43,9 +43,9 @@ const resumeContent = {
       {
         title: "Seznam.cz, Prague · AI Product Manager / Ranking Engineer",
         period: "Jul 2026 – Nov 2026",
-        description: "Evaluation and integration of real-estate search (Sreality) into Seznam Asistent, Seznam's LLM assistant.",
+        description: "Evaluation and integration of real-estate search (Sreality) into Seznam AI, Seznam's LLM assistant.",
         bullets: [
-          "Led the discovery for bringing Sreality (real-estate portal) into Seznam Asistent. Analysed live assistant traces to see how users ask about real estate, and replaced the planned scenario taxonomy with one based on actual user behaviour.",
+          "Led the discovery for bringing Sreality (real-estate portal) into Seznam AI. Analysed live assistant traces to see how users ask about real estate, and replaced the planned scenario taxonomy with one based on actual user behaviour.",
           "Designed and built an LLM-as-a-judge cascade that classifies real-estate queries, evaluated against a hand-labelled goldset with Cohen's κ.",
           "Built internal Python tooling for trace analysis and annotation (Langfuse, Streamlit).",
           "Defined Sreality's Q4 roadmap within FindHub Relevance: automated search-quality monitoring, locality detection and reranking."
@@ -157,9 +157,9 @@ const resumeContent = {
       {
         title: "Seznam.cz, Praha · AI Product Manager / Ranking Engineer",
         period: "Čvc 2026 – Lis 2026",
-        description: "Evaluace a integrace realitního vyhledávání (Sreality) do Seznam Asistenta, LLM asistenta společnosti Seznam.",
+        description: "Evaluace a integrace realitního vyhledávání (Sreality) do Seznam AI, LLM asistenta společnosti Seznam.",
         bullets: [
-          "Vedla úvodní analýzu pro integraci realitního portálu Sreality do Seznam Asistenta. Analyzovala produkční trace asistenta, aby zjistila, jak se uživatelé ptají na nemovitosti, a nahradila plánovanou taxonomii scénářů taxonomií založenou na skutečném chování uživatelů.",
+          "Vedla úvodní analýzu pro integraci realitního portálu Sreality do Seznam AI. Analyzovala produkční trace asistenta, aby zjistila, jak se uživatelé ptají na nemovitosti, a nahradila plánovanou taxonomii scénářů taxonomií založenou na skutečném chování uživatelů.",
           "Navrhla a postavila kaskádu LLM-as-a-judge pro klasifikaci realitních dotazů, vyhodnocenou proti ručně anotovanému goldsetu pomocí Cohenova κ.",
           "Vytvořila interní nástroje v Pythonu pro analýzu a anotaci traců (Langfuse, Streamlit).",
           "Definovala Q4 roadmapu Sreality v rámci FindHub Relevance: automatizovaný monitoring kvality vyhledávání, detekci lokalit a reranking."

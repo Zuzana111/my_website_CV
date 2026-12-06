@@ -39,7 +39,7 @@ export const copy = {
       greeting: "Hello, my name is Zuzana.",
       welcome: "Welcome!",
       title: "Applied ML & LLM Evaluation",
-      description: "I build evaluation for LLM products, from hand-labelled goldsets to LLM-as-a-judge classifiers running on live traffic. Most recently at Seznam, on real-estate search in its AI assistant. Before that, 10+ years in enterprise SAP systems.",
+      description: "I build evaluation for LLM products, from hand-labelled goldsets to LLM-as-a-judge classifiers running on live traffic. Most recently at Seznam.cz, on real-estate search in its AI assistant. Before that, 10+ years in enterprise SAP systems.",
       primaryCta: "View Projects",
       secondaryCta: "Resume",
       focusTitle: "Experience",
@@ -48,7 +48,7 @@ export const copy = {
     aboutSnapshot: {
       eyebrow: "About me",
       title: "LLM evaluation and enterprise systems",
-      description: "In 2026 I joined Seznam.cz to work on Seznam Asistent, the company's AI assistant. I led the discovery for bringing real-estate search into the assistant, and designed and evaluated an LLM-as-a-judge classifier for routing real-estate queries.",
+      description: "In 2026 I joined Seznam.cz to work on Seznam AI, the company's AI assistant. I led the discovery for bringing real-estate search into the assistant, and designed and evaluated an LLM-as-a-judge classifier for routing real-estate queries.",
       body: "I bring 10+ years of SAP Basis and Security experience in enterprise monitoring, incident response, and release coordination.",
       link: "More about my background"
     },
@@ -117,7 +117,7 @@ export const copy = {
       backgroundBody:
         "I spent 10+ years in enterprise IT — at Accenture, Škoda Auto, CETIN, and others — working on SAP environments where data quality and system reliability were business-critical. That work taught me how to operate inside complex technical environments, where precision matters and things break in ways that affect real people.",
       shiftTitle: "Applied machine learning",
-      shiftBody: "In 2026 I joined Seznam.cz to work on Seznam Asistent, the company's AI assistant. I led the discovery for bringing real-estate search into the assistant, and designed and evaluated an LLM-as-a-judge classifier for routing real-estate queries.",
+      shiftBody: "In 2026 I joined Seznam.cz to work on Seznam AI, the company's AI assistant. I led the discovery for bringing real-estate search into the assistant, and designed and evaluated an LLM-as-a-judge classifier for routing real-estate queries.",
       lookingTitle: "What I'm looking for",
       lookingBody: "Currently open to ML engineering roles in Prague.",
       skillsTitle: "Skills",
@@ -231,7 +231,7 @@ export const copy = {
       greeting: "Ahoj, jmenuji se Zuzana.",
       welcome: "Vítejte!",
       title: "Aplikované ML a evaluace LLM",
-      description: "Vytvářím evaluace pro LLM produkty, od ručně anotovaných goldsetů po klasifikátory LLM-as-a-judge na živém provozu. Naposledy v Seznamu, kde jsem pracovala na realitním vyhledávání v jeho AI asistentovi. Předtím přes 10 let v podnikových SAP systémech.",
+      description: "Vytvářím evaluace pro LLM produkty, od ručně anotovaných goldsetů po klasifikátory LLM-as-a-judge na živém provozu. Naposledy v Seznam.cz, kde jsem pracovala na realitním vyhledávání v jeho AI asistentovi. Předtím přes 10 let v podnikových SAP systémech.",
       primaryCta: "Zobrazit projekty",
       secondaryCta: "Životopis",
       focusTitle: "Zkušenosti",
@@ -240,7 +240,7 @@ export const copy = {
     aboutSnapshot: {
       eyebrow: "O mně",
       title: "Evaluace LLM a podnikové systémy",
-      description: "V roce 2026 jsem nastoupila do Seznam.cz, kde jsem pracovala na firemním AI asistentovi Seznam Asistent. Vedla jsem úvodní analýzu pro začlenění realitního vyhledávání do asistenta a navrhla a vyhodnotila klasifikátor LLM-as-a-judge pro směrování realitních dotazů.",
+      description: "V roce 2026 jsem nastoupila do Seznam.cz, kde jsem pracovala na firemním AI asistentovi Seznam AI. Vedla jsem úvodní analýzu pro začlenění realitního vyhledávání do asistenta a navrhla a vyhodnotila klasifikátor LLM-as-a-judge pro směrování realitních dotazů.",
       body: "Ze SAP Basis a Security si přináším přes 10 let zkušeností s monitoringem, řešením incidentů a koordinací releasů.",
       link: "Více o mém zázemí"
     },
@@ -379,7 +379,7 @@ export const copy = {
       backgroundBody:
         "Strávila jsem více než 10 let v enterprise IT — v Accenture, Škoda Auto, CETIN a dalších firmách — prací v SAP prostředích, kde byla kvalita dat a spolehlivost systémů kritická pro business. Tahle zkušenost mě naučila fungovat ve složitých technických prostředích, kde záleží na přesnosti a kde se chyby reálně dotýkají lidí.",
       shiftTitle: "Aplikované strojové učení",
-      shiftBody: "V roce 2026 jsem nastoupila do Seznam.cz, kde jsem pracovala na firemním AI asistentovi Seznam Asistent. Vedla jsem úvodní analýzu pro začlenění realitního vyhledávání do asistenta a navrhla a vyhodnotila klasifikátor LLM-as-a-judge pro směrování realitních dotazů.",
+      shiftBody: "V roce 2026 jsem nastoupila do Seznam.cz, kde jsem pracovala na firemním AI asistentovi Seznam AI. Vedla jsem úvodní analýzu pro začlenění realitního vyhledávání do asistenta a navrhla a vyhodnotila klasifikátor LLM-as-a-judge pro směrování realitních dotazů.",
       lookingTitle: "Co hledám",
       lookingBody: "Aktuálně hledám pozici ML engineera v Praze.",
       skillsTitle: "Dovednosti",
